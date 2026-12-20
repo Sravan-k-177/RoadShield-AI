@@ -1,0 +1,29 @@
+{
+  "model": "SUMO XGBoost conflict proxy surrogate",
+  "method": "XGBoost native TreeSHAP",
+  "mean_absolute_contribution": {
+    "num__signal": 21.029592514038086,
+    "num__speed_mps": 5.071295261383057,
+    "num__truck_share": 7.272845268249512,
+    "demand__demand_day": 0.8107666969299316,
+    "demand__demand_night": 0.0
+  },
+  "example": {
+    "design": {
+      "signal": 0,
+      "speed_mps": 10,
+      "truck_share": 0.1,
+      "demand": "day"
+    },
+    "base_value": 72.2813491821289,
+    "feature_contributions": {
+      "num__signal": -19.118057250976562,
+      "num__speed_mps": -7.606944561004639,
+      "num__truck_share": -3.636422872543335,
+      "demand__demand_day": 0.9553918838500977,
+      "demand__demand_night": 0.0
+    },
+    "predicted_conflict_proxy": 42.87531661987305
+  },
+  "interpretation": "Associations inside a model trained on synthetic SUMO designs; no causal claim or real-world injury effect."
+}

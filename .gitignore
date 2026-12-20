@@ -1,0 +1,12 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+submission/*.zip
+submission/dashboard_actual.png
+submission/*.pdf
+submission/*.pptx
+submission/*.docx
+*.egg-info/
+*.joblib
+

@@ -1,0 +1,123 @@
+{
+  "dataset_rows": 3253,
+  "published_rows": 3257,
+  "corridor_1_rows": 1398,
+  "corridor_2_rows": 1855,
+  "target": "Accident_Severity_C in {1 fatal, 2 grievous}",
+  "validation": "Train on first corridor; test on second corridor (order verified by Accident_Index reset)",
+  "excluded_for_leakage": [
+    "all casualty counts",
+    "Accident_Severity_C",
+    "classification",
+    "accident index",
+    "serial number",
+    "date",
+    "remarks",
+    "collision nature",
+    "causes"
+  ],
+  "features": [
+    "hour",
+    "Day_of_Week",
+    "Accident_Location_A",
+    "Road_Feature_E",
+    "Road_Condition_F",
+    "Intersection_Type_G",
+    "Weather_Conditions_H",
+    "Vehicle_Type_Involved_J_V1",
+    "Vehicle_Type_Involved_J_V2",
+    "Number_of_Vehicles"
+  ],
+  "train_class_counts": {
+    "0": 847,
+    "1": 551
+  },
+  "test_class_counts": {
+    "1": 938,
+    "0": 917
+  },
+  "models": {
+    "logistic_regression": {
+      "severe_recall": 0.7985074626865671,
+      "severe_precision": 0.512311901504788,
+      "severe_f1": 0.6241666666666666,
+      "pr_auc": 0.536134434850902,
+      "roc_auc": 0.5362839564446036,
+      "confusion_matrix_0_1": [
+        [
+          204,
+          713
+        ],
+        [
+          189,
+          749
+        ]
+      ],
+      "brier": 0.26555197989078355,
+      "test_prevalence": 0.5056603773584906
+    },
+    "random_forest": {
+      "severe_recall": 0.7867803837953091,
+      "severe_precision": 0.491672218520986,
+      "severe_f1": 0.6051660516605166,
+      "pr_auc": 0.47341244459056936,
+      "roc_auc": 0.4564713432370784,
+      "confusion_matrix_0_1": [
+        [
+          154,
+          763
+        ],
+        [
+          200,
+          738
+        ]
+      ],
+      "brier": 0.25980265159792904,
+      "test_prevalence": 0.5056603773584906
+    },
+    "xgboost": {
+      "severe_recall": 0.3017057569296375,
+      "severe_precision": 0.5136116152450091,
+      "severe_f1": 0.3801208865010074,
+      "pr_auc": 0.49205634434618417,
+      "roc_auc": 0.47765902532825816,
+      "confusion_matrix_0_1": [
+        [
+          649,
+          268
+        ],
+        [
+          655,
+          283
+        ]
+      ],
+      "brier": 0.26813191175460815,
+      "test_prevalence": 0.5056603773584906
+    },
+    "prevalence_baseline": {
+      "severe_recall": 0.0,
+      "severe_precision": 0.0,
+      "severe_f1": 0.0,
+      "pr_auc": 0.5056603773584906,
+      "roc_auc": 0.5,
+      "confusion_matrix_0_1": [
+        [
+          917,
+          0
+        ],
+        [
+          938,
+          0
+        ]
+      ],
+      "brier": 0.26240598639481,
+      "test_prevalence": 0.5056603773584906
+    }
+  },
+  "limitations": [
+    "Only two highway corridors; transfer to other Indian roads is unvalidated.",
+    "Crash records have no non-crash exposure denominator and cannot predict crash occurrence.",
+    "Severity coding inferred from casualty counts; publisher data dictionary still needed.",
+    "Weather and road fields may be recorded after a collision, limiting real-time use."
+  ]
+}

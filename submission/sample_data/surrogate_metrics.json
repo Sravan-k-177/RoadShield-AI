@@ -1,0 +1,56 @@
+{
+  "runs": 32,
+  "distinct_designs": 16,
+  "validation": "25% held-out designs; repeated seeds grouped",
+  "measures": "SUMO-derived surrogate conflict and mobility measures, not observed crashes",
+  "targets": {
+    "conflict_burden_per_1000_vehicle_seconds": {
+      "mean_baseline_mae": 20.620962866082024,
+      "gaussian_process_mae": 8.212032371324124,
+      "random_forest_mae": 3.3125900039913923,
+      "xgboost_mae": 3.8418002128601074
+    },
+    "high_conflicts_per_1000_vehicle_seconds": {
+      "mean_baseline_mae": 8.008872829256486,
+      "gaussian_process_mae": 3.73783600289645,
+      "random_forest_mae": 4.00269092578114,
+      "xgboost_mae": 3.7099976539611816
+    },
+    "passenger_travel_time_s": {
+      "mean_baseline_mae": 10.03511784747235,
+      "gaussian_process_mae": 7.363376525783234,
+      "random_forest_mae": 4.48670569502959,
+      "xgboost_mae": 9.00491714477539
+    },
+    "freight_travel_time_s": {
+      "mean_baseline_mae": 10.593348811948957,
+      "gaussian_process_mae": 10.593348680294245,
+      "random_forest_mae": 10.175964004064404,
+      "xgboost_mae": 19.117095947265625
+    },
+    "queue_vehicle_seconds": {
+      "mean_baseline_mae": 1200.2291666666667,
+      "gaussian_process_mae": 1191.45936920963,
+      "random_forest_mae": 742.008304811508,
+      "xgboost_mae": 403.7302551269531
+    },
+    "completion_fraction": {
+      "mean_baseline_mae": 0.0662878787878788,
+      "gaussian_process_mae": 0.0662878793707536,
+      "random_forest_mae": 0.023951695663343195,
+      "xgboost_mae": 0.020448356866836548
+    },
+    "hard_brakes_per_1000_vehicle_seconds": {
+      "mean_baseline_mae": 0.6584513093302555,
+      "gaussian_process_mae": 0.2930386387715722,
+      "random_forest_mae": 0.09868301093095583,
+      "xgboost_mae": 0.1803969293832779
+    }
+  },
+  "synthetic_assumptions": [
+    "Four-arm idealized junction",
+    "Day and night arrival gaps are assumptions",
+    "Truck share 10% or 30% is an assumption",
+    "No observed crash conversion factor"
+  ]
+}

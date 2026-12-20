@@ -1,0 +1,33 @@
+{
+  "rows": 100927,
+  "train_rows": 74878,
+  "test_rows": 26049,
+  "validation": "January-September 2024 training; October-December 2024 test",
+  "target": "At least one serious or fatal casualty in a police-reported personal-injury collision",
+  "features": [
+    "hour",
+    "day_of_week",
+    "road_type",
+    "speed_limit",
+    "junction_detail",
+    "junction_control",
+    "light_conditions",
+    "weather_conditions",
+    "road_surface_conditions",
+    "urban_or_rural_area",
+    "number_of_vehicles",
+    "distinct_vehicle_types"
+  ],
+  "joins": "Vehicle types and worst casualty severity aggregated by collision_index before one-to-one joins",
+  "serious_or_fatal_recall": 0.6189102564102564,
+  "precision": 0.3076310339334077,
+  "f1": 0.4109822283707566,
+  "pr_auc": 0.32344594615548017,
+  "brier": 0.23571704441192198,
+  "test_prevalence": 0.23954854313025453,
+  "limitations": [
+    "Great Britain data, not validated for India",
+    "Only police-reported personal-injury collisions",
+    "Predicts severity conditional on a recorded injury collision, not crash occurrence"
+  ]
+}

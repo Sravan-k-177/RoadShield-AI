@@ -1,0 +1,83 @@
+{
+  "source": "reconstructed Chennai, Zenodo 10.5281/zenodo.18341896, parts 1 and 2",
+  "observations": 108452,
+  "part1_observations": 55042,
+  "part2_observations": 53410,
+  "vehicle_types": {
+    "motorcycle": {
+      "observations": 58932,
+      "vehicles": 1694,
+      "speed_mps_p50": 11.419452932369785,
+      "speed_mps_p85": 13.900244570614117,
+      "accel_positive_mps2_p85": 1.5514757178725105,
+      "braking_mps2_p85_magnitude": 1.462670254384843,
+      "absolute_lateral_speed_mps_p85": 0.34911070169614106
+    },
+    "bus": {
+      "observations": 3792,
+      "vehicles": 95,
+      "speed_mps_p50": 10.781706538441526,
+      "speed_mps_p85": 12.385998150203003,
+      "accel_positive_mps2_p85": 1.2052899109758144,
+      "braking_mps2_p85_magnitude": 1.0668042420541202,
+      "absolute_lateral_speed_mps_p85": 0.2176859128954506
+    },
+    "car": {
+      "observations": 28029,
+      "vehicles": 800,
+      "speed_mps_p50": 11.648636407583156,
+      "speed_mps_p85": 13.871923224796731,
+      "accel_positive_mps2_p85": 1.2792302227302172,
+      "braking_mps2_p85_magnitude": 1.1566108455723947,
+      "absolute_lateral_speed_mps_p85": 0.26731322486329856
+    },
+    "auto_rickshaw": {
+      "observations": 15831,
+      "vehicles": 366,
+      "speed_mps_p50": 9.716156041669754,
+      "speed_mps_p85": 11.63874706545187,
+      "accel_positive_mps2_p85": 1.2870825739160003,
+      "braking_mps2_p85_magnitude": 1.1708818759723527,
+      "absolute_lateral_speed_mps_p85": 0.2125971754427599
+    },
+    "truck": {
+      "observations": 381,
+      "vehicles": 9,
+      "speed_mps_p50": 10.69263912244495,
+      "speed_mps_p85": 12.67478770707309,
+      "accel_positive_mps2_p85": 1.2904457970178669,
+      "braking_mps2_p85_magnitude": 1.208110433987319,
+      "absolute_lateral_speed_mps_p85": 0.1886718865569362
+    },
+    "light_commercial": {
+      "observations": 1487,
+      "vehicles": 40,
+      "speed_mps_p50": 11.421878854527963,
+      "speed_mps_p85": 13.258090085828696,
+      "accel_positive_mps2_p85": 1.3373863777320516,
+      "braking_mps2_p85_magnitude": 1.1247732423191152,
+      "absolute_lateral_speed_mps_p85": 0.2790844140334815
+    }
+  },
+  "following_pairs": 82352,
+  "limitations": [
+    "Single urban afternoon period, not rural or night freight behaviour.",
+    "Leader association is an approximate lateral-overlap rule.",
+    "Published reconstructed trajectory data, not independent field validation."
+  ],
+  "idm": {
+    "validated_against_constant": false,
+    "parameters": {
+      "desired_speed_mps": 13.556869489365717,
+      "max_acceleration_mps2": 0.20000000000000326,
+      "comfortable_braking_mps2": 5.999999999999999,
+      "time_headway_s": 0.3000000000000002,
+      "minimum_gap_m": 0.20000000000000118
+    },
+    "held_out_vehicle_rmse_mps2": 1.094535490534857,
+    "constant_baseline_rmse_mps2": 0.9646850539437454,
+    "train_pairs": 41735,
+    "test_pairs": 40617,
+    "validation": "Train on first 15 minutes; test on second 15 minutes"
+  }
+}

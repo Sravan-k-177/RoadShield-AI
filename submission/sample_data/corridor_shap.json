@@ -1,0 +1,24 @@
+{
+  "model": "3 km corridor XGBoost burden surrogate",
+  "method": "native XGBoost TreeSHAP",
+  "mean_absolute_contribution": {
+    "surface_speed": 0.02409670129418373,
+    "approach_speed": 0.2103939950466156,
+    "lanes": 0.19007882475852966,
+    "signal": 0.0,
+    "truck_share": 0.0386047437787056
+  },
+  "example": {
+    "run_id": "corridor_nosublane_existing_damage_day_11",
+    "base_value": 0.712674617767334,
+    "feature_contributions": {
+      "surface_speed": -0.05708533152937889,
+      "approach_speed": -0.22558622062206268,
+      "lanes": 0.11343574523925781,
+      "signal": 0.0,
+      "truck_share": -0.04684092849493027
+    },
+    "prediction": 0.49659788608551025
+  },
+  "caveat": "Ten distinct simulated design-demand groups; explanations describe model associations, not causal road safety effects."
+}

@@ -1,0 +1,16 @@
+{
+  "warnings": [
+    "SUMO SSM reported internal junction geometry warnings; some crossing conflicts may be missed.",
+    "No field-verified conflict or injury conversion factor.",
+    "No surveyed right-of-way or engineering cost; feasibility is conditional.",
+    "No observed hourly freight counts; day and night demand are declared assumptions.",
+    "Simulation collisions are model events, not observed road crashes.",
+    "No pedestrian simulation or emergency access validation.",
+    "The main comparison uses standard lanes because sublane mode produced many simulated collisions; sublane sensitivity files are retained."
+  ],
+  "unsupported_conflicts": [
+    "opposing traffic outside modelled lanes",
+    "pedestrian encounters",
+    "close passing lateral clearance"
+  ]
+}

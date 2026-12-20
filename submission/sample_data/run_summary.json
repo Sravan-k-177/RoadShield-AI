@@ -1,0 +1,15 @@
+{
+  "runs": 20,
+  "verification_runs": 12,
+  "scenarios": [
+    "day",
+    "night_freight"
+  ],
+  "interventions": [
+    "existing_damage",
+    "resurfaced",
+    "widened",
+    "targeted_speed_signal",
+    "combined"
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "dataset": "20 executed 3 km corridor SUMO runs",
+  "distinct_configuration_groups": 10,
+  "validation": "Two of ten intervention-demand groups held out, repeated seeds kept together",
+  "training_rows": 16,
+  "test_rows": 4,
+  "features": [
+    "surface_speed",
+    "approach_speed",
+    "lanes",
+    "signal",
+    "truck_share"
+  ],
+  "warning": "Only ten distinct designs and incomplete SSM crossing coverage; models are exploratory, not validated for real-road decisions",
+  "targets": {
+    "weighted_burden_per_1000_vehicle_seconds": {
+      "mean_baseline_mae": 0.21400624999999998,
+      "mean_baseline_rmse": 0.29265001288068054,
+      "gaussian_process_mae": 0.0338208337124421,
+      "gaussian_process_rmse": 0.035008157052503756,
+      "random_forest_mae": 0.14903310357142835,
+      "random_forest_rmse": 0.14926645494686586,
+      "xgboost_mae": 0.03985036164522171,
+      "xgboost_rmse": 0.040665949645762284
+    },
+    "higher_conflicts_per_1000_vehicle_seconds": {
+      "mean_baseline_mae": 0.03895000000000001,
+      "mean_baseline_rmse": 0.04640676136081897,
+      "gaussian_process_mae": 0.038949999983775664,
+      "gaussian_process_rmse": 0.04640676133980094,
+      "random_forest_mae": 0.027588604761904768,
+      "random_forest_rmse": 0.03382228526207881,
+      "xgboost_mae": 0.018089286983013153,
+      "xgboost_rmse": 0.023920584133658385
+    },
+    "passenger_travel_time_s": {
+      "mean_baseline_mae": 13.411625241312734,
+      "mean_baseline_rmse": 14.918534897137487,
+      "gaussian_process_mae": 6.2536715772748295,
+      "gaussian_process_rmse": 7.091221545942163,
+      "random_forest_mae": 6.728998125995872,
+      "random_forest_rmse": 7.134056679753338,
+      "xgboost_mae": 5.479686737060547,
+      "xgboost_rmse": 5.82731070467571
+    },
+    "freight_travel_time_s": {
+      "mean_baseline_mae": 11.328377329192527,
+      "mean_baseline_rmse": 13.797545933874144,
+      "gaussian_process_mae": 6.108376781319457,
+      "gaussian_process_rmse": 7.5325327486504525,
+      "random_forest_mae": 5.913107050428884,
+      "random_forest_rmse": 7.0585211214872325,
+      "xgboost_mae": 7.000511169433594,
+      "xgboost_rmse": 8.000323765878898
+    },
+    "queue_vehicle_seconds": {
+      "mean_baseline_mae": 294.75,
+      "mean_baseline_rmse": 416.6434326855519,
+      "gaussian_process_mae": 161.631073646005,
+      "gaussian_process_rmse": 271.52614016101614,
+      "random_forest_mae": 234.94633928571432,
+      "random_forest_rmse": 255.18537399889993,
+      "xgboost_mae": 174.16790771484375,
+      "xgboost_rmse": 203.959736758876
+    },
+    "hard_braking_events": {
+      "mean_baseline_mae": 1.125,
+      "mean_baseline_rmse": 1.125,
+      "gaussian_process_mae": 0.4228912980581059,
+      "gaussian_process_rmse": 0.4957998642622334,
+      "random_forest_mae": 0.46776388888888887,
+      "random_forest_rmse": 0.6527390476099092,
+      "xgboost_mae": 0.029622921720147133,
+      "xgboost_rmse": 0.029622922008857636
+    },
+    "completion_fraction": {
+      "mean_baseline_mae": 0.0,
+      "mean_baseline_rmse": 0.0,
+      "gaussian_process_mae": 0.0,
+      "gaussian_process_rmse": 0.0,
+      "random_forest_mae": 0.0,
+      "random_forest_rmse": 0.0,
+      "xgboost_mae": 0.0,
+      "xgboost_rmse": 0.0
+    }
+  }
+}

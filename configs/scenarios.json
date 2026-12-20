@@ -1,0 +1,14 @@
+{
+  "status": "synthetic assumptions awaiting local counts",
+  "observation_window_seconds": 120,
+  "simulation_horizon_seconds": 300,
+  "day_main_road_arrival_gap_seconds": 2.5,
+  "day_side_road_arrival_gap_seconds": 7.0,
+  "night_main_road_arrival_gap_seconds": 4.5,
+  "night_side_road_arrival_gap_seconds": 10.0,
+  "truck_share_options": [0.1, 0.3],
+  "speed_cap_mps_options": [10, 14],
+  "junction_options": ["priority", "traffic_light"],
+  "source": "Scenario assumptions, not a fitted local freight demand model"
+}
+

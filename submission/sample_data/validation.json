@@ -1,0 +1,83 @@
+{
+  "experiment_runs": 20,
+  "successful_runs": 20,
+  "verification_runs": 12,
+  "same_demand_and_seed_across_alternatives": true,
+  "all_training_runs_completed": true,
+  "all_training_runs_zero_teleport": true,
+  "recommendations": [
+    {
+      "scenario": "day",
+      "candidate": "widened",
+      "status": "simulation_candidate_passed",
+      "basis": "Measured SUMO design ranking; real cost and available right-of-way unverified",
+      "extra_width_m_assumption": 3.2,
+      "cost_tier_assumption": 3,
+      "selection_priority": [
+        "simulated collision indicator",
+        "higher-severity potential conflicts",
+        "severity-weighted conflict rate",
+        "passenger travel time",
+        "cost tier"
+      ],
+      "rejected_alternatives": [
+        "combined",
+        "resurfaced",
+        "targeted_speed_signal"
+      ],
+      "fresh_seed_baseline": {
+        "mean_collisions": 4.0,
+        "mean_weighted_burden_rate": 0.45545,
+        "mean_passenger_time_s": 250.35245901639345,
+        "mean_freight_time_s": 245.83333333333334
+      },
+      "fresh_seed_candidate": {
+        "mean_collisions": 0.0,
+        "mean_weighted_burden_rate": 0.2195,
+        "mean_passenger_time_s": 194.77049180327867,
+        "mean_freight_time_s": 198.05555555555554
+      }
+    },
+    {
+      "scenario": "night_freight",
+      "candidate": "widened",
+      "status": "simulation_candidate_passed",
+      "basis": "Measured SUMO design ranking; real cost and available right-of-way unverified",
+      "extra_width_m_assumption": 3.2,
+      "cost_tier_assumption": 3,
+      "selection_priority": [
+        "simulated collision indicator",
+        "higher-severity potential conflicts",
+        "severity-weighted conflict rate",
+        "passenger travel time",
+        "cost tier"
+      ],
+      "rejected_alternatives": [
+        "combined",
+        "resurfaced",
+        "targeted_speed_signal"
+      ],
+      "fresh_seed_baseline": {
+        "mean_collisions": 5.0,
+        "mean_weighted_burden_rate": 0.56425,
+        "mean_passenger_time_s": 237.26495726495727,
+        "mean_freight_time_s": 257.69047619047615
+      },
+      "fresh_seed_candidate": {
+        "mean_collisions": 0.0,
+        "mean_weighted_burden_rate": 0.26339999999999997,
+        "mean_passenger_time_s": 197.0405982905983,
+        "mean_freight_time_s": 207.44642857142856
+      }
+    }
+  ],
+  "limitations": [
+    "SUMO SSM reported internal junction geometry warnings; some crossing conflicts may be missed.",
+    "No field-verified conflict or injury conversion factor.",
+    "No surveyed right-of-way or engineering cost; feasibility is conditional.",
+    "No observed hourly freight counts; day and night demand are declared assumptions.",
+    "Simulation collisions are model events, not observed road crashes.",
+    "No pedestrian simulation or emergency access validation.",
+    "The main comparison uses standard lanes because sublane mode produced many simulated collisions; sublane sensitivity files are retained."
+  ]
+}

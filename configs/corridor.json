@@ -1,0 +1,22 @@
+{
+  "provenance": "declared synthetic assumptions, not measured Indian corridor demand or engineering design",
+  "length_m": 3000,
+  "driving_side": "left",
+  "trip_departure_window_s": 180,
+  "maximum_simulation_horizon_s": 540,
+  "scenarios": {
+    "day": {"main_arrival_gap_s": 8, "branch_arrival_gap_s": 15, "truck_share": 0.10},
+    "night_freight": {"main_arrival_gap_s": 10, "branch_arrival_gap_s": 15, "truck_share": 0.35}
+  },
+  "conflict_proxy": {
+    "ttc_urgency_window_s": 3,
+    "pet_urgency_window_s": 2,
+    "drac_urgency_start_m_per_s2": 3,
+    "drac_urgency_full_m_per_s2": 6,
+    "higher_potential_urgency_threshold": 0.7,
+    "higher_potential_consequence_threshold": 1.3,
+    "higher_potential_speed_floor_m_per_s": 5
+  },
+  "feasibility_assumptions": {"maximum_extra_width_m": 3.2, "maximum_relative_cost_tier": 3, "minimum_completion_fraction": 0.95},
+  "limitations": ["Cost and width have not been surveyed", "SSM reported junction geometry warnings", "No local observed demand counts"]
+}

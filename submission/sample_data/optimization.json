@@ -1,0 +1,328 @@
+{
+  "selection": "Constrained enumeration of measured designs; safety proxy first, then passenger and freight mobility",
+  "feasibility": {
+    "minimum_completion": 0.95,
+    "maximum_mean_passenger_time_s": 90
+  },
+  "scenarios": [
+    {
+      "demand": "day",
+      "truck_share": 0.1,
+      "evaluated_designs": [
+        {
+          "signal": 0,
+          "speed_mps": 10,
+          "conflict_rate": 37.05255850137904,
+          "completion": 0.9962121212121212,
+          "passenger_time": 80.5285919245747,
+          "freight_time": 89.875,
+          "brakes": 0.0
+        },
+        {
+          "signal": 0,
+          "speed_mps": 14,
+          "conflict_rate": 72.66981223533787,
+          "completion": 0.9204545454545454,
+          "passenger_time": 48.64483446350219,
+          "freight_time": 51.4,
+          "brakes": 0.0
+        },
+        {
+          "signal": 1,
+          "speed_mps": 10,
+          "conflict_rate": 80.45050850191595,
+          "completion": 0.9962121212121212,
+          "passenger_time": 66.29051260851591,
+          "freight_time": 65.93589743589743,
+          "brakes": 11.0
+        },
+        {
+          "signal": 1,
+          "speed_mps": 14,
+          "conflict_rate": 74.30343906963093,
+          "completion": 0.9886363636363636,
+          "passenger_time": 48.231917577796466,
+          "freight_time": 56.376068376068375,
+          "brakes": 11.0
+        }
+      ],
+      "status": "verification_failed",
+      "selected": {
+        "signal": 0.0,
+        "speed_mps": 10.0,
+        "conflict_rate": 37.05255850137904,
+        "completion": 0.9962121212121212,
+        "passenger_time": 80.5285919245747,
+        "freight_time": 89.875,
+        "brakes": 0.0
+      },
+      "verification": [
+        {
+          "id": "s0_v10_t0.1_dday_r47",
+          "signal": 0,
+          "speed_mps": 10,
+          "truck_share": 0.1,
+          "demand": "day",
+          "seed": 47,
+          "requested_trips": 132,
+          "completed_trips": 125,
+          "vehicle_seconds_exposure": 11498,
+          "severity_weighted_conflict_proxy": 405.0812,
+          "higher_severity_conflict_proxy": 206,
+          "hard_braking_events": 0,
+          "queue_vehicle_seconds": 5858.0,
+          "passenger_travel_time_s": 88.04545454545455,
+          "freight_travel_time_s": 45.333333333333336,
+          "status": "completed"
+        },
+        {
+          "id": "s0_v10_t0.1_dday_r59",
+          "signal": 0,
+          "speed_mps": 10,
+          "truck_share": 0.1,
+          "demand": "day",
+          "seed": 59,
+          "requested_trips": 132,
+          "completed_trips": 123,
+          "vehicle_seconds_exposure": 11066,
+          "severity_weighted_conflict_proxy": 563.6739,
+          "higher_severity_conflict_proxy": 253,
+          "hard_braking_events": 0,
+          "queue_vehicle_seconds": 5365.0,
+          "passenger_travel_time_s": 76.23214285714286,
+          "freight_travel_time_s": 95.36363636363636,
+          "status": "completed"
+        }
+      ]
+    },
+    {
+      "demand": "day",
+      "truck_share": 0.3,
+      "evaluated_designs": [
+        {
+          "signal": 0,
+          "speed_mps": 10,
+          "conflict_rate": 39.740458560320576,
+          "completion": 0.8409090909090908,
+          "passenger_time": 73.58566433566433,
+          "freight_time": 59.91825972313777,
+          "brakes": 0.0
+        },
+        {
+          "signal": 0,
+          "speed_mps": 14,
+          "conflict_rate": 59.47798540661226,
+          "completion": 0.7196969696969697,
+          "passenger_time": 44.47196765498652,
+          "freight_time": 47.61351351351351,
+          "brakes": 0.0
+        },
+        {
+          "signal": 1,
+          "speed_mps": 10,
+          "conflict_rate": 107.50120314889861,
+          "completion": 0.8901515151515151,
+          "passenger_time": 63.57686746987952,
+          "freight_time": 67.6804054054054,
+          "brakes": 11.5
+        },
+        {
+          "signal": 1,
+          "speed_mps": 14,
+          "conflict_rate": 107.09421047648755,
+          "completion": 0.9015151515151515,
+          "passenger_time": 49.26002506265664,
+          "freight_time": 52.41842105263158,
+          "brakes": 13.5
+        }
+      ],
+      "status": "no_feasible_tested_design"
+    },
+    {
+      "demand": "night",
+      "truck_share": 0.1,
+      "evaluated_designs": [
+        {
+          "signal": 0,
+          "speed_mps": 10,
+          "conflict_rate": 33.625487750813875,
+          "completion": 1.0,
+          "passenger_time": 64.47702702702703,
+          "freight_time": 52.0625,
+          "brakes": 0.0
+        },
+        {
+          "signal": 0,
+          "speed_mps": 14,
+          "conflict_rate": 65.72740162616589,
+          "completion": 1.0,
+          "passenger_time": 47.596718146718146,
+          "freight_time": 45.9375,
+          "brakes": 0.0
+        },
+        {
+          "signal": 1,
+          "speed_mps": 10,
+          "conflict_rate": 77.850314745678,
+          "completion": 1.0,
+          "passenger_time": 60.37992277992278,
+          "freight_time": 66.8125,
+          "brakes": 8.0
+        },
+        {
+          "signal": 1,
+          "speed_mps": 14,
+          "conflict_rate": 83.16580514006137,
+          "completion": 1.0,
+          "passenger_time": 50.26428571428572,
+          "freight_time": 55.5,
+          "brakes": 11.5
+        }
+      ],
+      "status": "verified_simulation_constraints",
+      "selected": {
+        "signal": 0.0,
+        "speed_mps": 10.0,
+        "conflict_rate": 33.625487750813875,
+        "completion": 1.0,
+        "passenger_time": 64.47702702702703,
+        "freight_time": 52.0625,
+        "brakes": 0.0
+      },
+      "verification": [
+        {
+          "id": "s0_v10_t0.1_dnight_r47",
+          "signal": 0,
+          "speed_mps": 10,
+          "truck_share": 0.1,
+          "demand": "night",
+          "seed": 47,
+          "requested_trips": 78,
+          "completed_trips": 78,
+          "vehicle_seconds_exposure": 4984,
+          "severity_weighted_conflict_proxy": 167.6888,
+          "higher_severity_conflict_proxy": 65,
+          "hard_braking_events": 0,
+          "queue_vehicle_seconds": 1803.0,
+          "passenger_travel_time_s": 63.707692307692305,
+          "freight_travel_time_s": 64.84615384615384,
+          "status": "completed"
+        },
+        {
+          "id": "s0_v10_t0.1_dnight_r59",
+          "signal": 0,
+          "speed_mps": 10,
+          "truck_share": 0.1,
+          "demand": "night",
+          "seed": 59,
+          "requested_trips": 78,
+          "completed_trips": 78,
+          "vehicle_seconds_exposure": 4898,
+          "severity_weighted_conflict_proxy": 151.7984,
+          "higher_severity_conflict_proxy": 69,
+          "hard_braking_events": 0,
+          "queue_vehicle_seconds": 1750.0,
+          "passenger_travel_time_s": 63.083333333333336,
+          "freight_travel_time_s": 59.333333333333336,
+          "status": "completed"
+        }
+      ]
+    },
+    {
+      "demand": "night",
+      "truck_share": 0.3,
+      "evaluated_designs": [
+        {
+          "signal": 0,
+          "speed_mps": 10,
+          "conflict_rate": 44.29496750956456,
+          "completion": 1.0,
+          "passenger_time": 67.44758220502901,
+          "freight_time": 61.89481065918653,
+          "brakes": 0.0
+        },
+        {
+          "signal": 0,
+          "speed_mps": 14,
+          "conflict_rate": 53.51278837421537,
+          "completion": 1.0,
+          "passenger_time": 66.61083172147002,
+          "freight_time": 64.65217391304347,
+          "brakes": 0.0
+        },
+        {
+          "signal": 1,
+          "speed_mps": 10,
+          "conflict_rate": 113.36019791235415,
+          "completion": 1.0,
+          "passenger_time": 63.987620889748555,
+          "freight_time": 73.31416549789621,
+          "brakes": 4.5
+        },
+        {
+          "signal": 1,
+          "speed_mps": 14,
+          "conflict_rate": 110.75937743435833,
+          "completion": 1.0,
+          "passenger_time": 49.99052224371373,
+          "freight_time": 56.618513323983166,
+          "brakes": 10.5
+        }
+      ],
+      "status": "verified_simulation_constraints",
+      "selected": {
+        "signal": 0.0,
+        "speed_mps": 10.0,
+        "conflict_rate": 44.29496750956456,
+        "completion": 1.0,
+        "passenger_time": 67.44758220502901,
+        "freight_time": 61.89481065918653,
+        "brakes": 0.0
+      },
+      "verification": [
+        {
+          "id": "s0_v10_t0.3_dnight_r47",
+          "signal": 0,
+          "speed_mps": 10,
+          "truck_share": 0.3,
+          "demand": "night",
+          "seed": 47,
+          "requested_trips": 78,
+          "completed_trips": 78,
+          "vehicle_seconds_exposure": 4819,
+          "severity_weighted_conflict_proxy": 192.0893,
+          "higher_severity_conflict_proxy": 45,
+          "hard_braking_events": 0,
+          "queue_vehicle_seconds": 1630.0,
+          "passenger_travel_time_s": 54.4,
+          "freight_travel_time_s": 74.96428571428571,
+          "status": "completed"
+        },
+        {
+          "id": "s0_v10_t0.3_dnight_r59",
+          "signal": 0,
+          "speed_mps": 10,
+          "truck_share": 0.3,
+          "demand": "night",
+          "seed": 59,
+          "requested_trips": 78,
+          "completed_trips": 78,
+          "vehicle_seconds_exposure": 5107,
+          "severity_weighted_conflict_proxy": 266.3171,
+          "higher_severity_conflict_proxy": 73,
+          "hard_braking_events": 0,
+          "queue_vehicle_seconds": 1867.0,
+          "passenger_travel_time_s": 61.824561403508774,
+          "freight_travel_time_s": 75.38095238095238,
+          "status": "completed"
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "No real crash outcomes or calibrated demand counts",
+    "Conflict proxy observes close following, not all crossing conflicts",
+    "Junction is idealized and not the downloaded OSM network",
+    "Economic cost, accessibility and physical feasibility of actual corridors were not evaluated"
+  ]
+}
