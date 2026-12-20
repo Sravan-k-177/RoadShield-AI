@@ -1302,9 +1302,9 @@ def build_deck() -> Path:
     ], size=10.4, space_after=5.8, bullet_color=CRIMSON)
 
     card(s, ML, 6.14, CW, 1.06, accent=TEAL, accent_side="left", fill=MIST)
-    txt(s, ML + 0.22, 6.26, 6.1, 0.24, "TEAM & CONTRIBUTIONS  (Replace Placeholders Before Upload)", size=9.2, color=TEAL, bold=True)
+    txt(s, ML + 0.22, 6.26, 6.1, 0.24, "AUTHOR  (SOLO PARTICIPANT)", size=9.2, color=TEAL, bold=True)
     txt(s, ML + 0.22, 6.52, 6.15, 0.54,
-        "[Team Member 1 Name] — [Role]   ·   [Team Member 2 Name] — [Role]\nPython · Eclipse SUMO 1.29 · scikit-learn · XGBoost · FastAPI · Streamlit",
+        "Kota Sravan — Research, Simulation, ML, API, Dashboards & Docs\nPython · Eclipse SUMO 1.29 · scikit-learn · XGBoost · FastAPI · Streamlit",
         size=10.3, color=NAVY, line_spacing=1.32)
     vrule(s, ML + 6.55, 6.28, 0.76, color=RULE, pt=0.9)
     txt(s, ML + 6.76, 6.26, 5.35, 0.24, "PRIMARY SOURCES & LICENCES", size=9.2, color=TEAL, bold=True)

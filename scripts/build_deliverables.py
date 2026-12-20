@@ -215,7 +215,7 @@ def build_pitch():
     text(slide,.7,6.2,11.8,.4,'Candidate is simulation-feasible only; it is not construction-ready.',17,ORANGE,True)
     # 10 Roadmap
     slide=base(ppt,'Pilot roadmap and honest limitations','10 · TEAM & NEXT STEPS')
-    text(slide,.7,1.85,11.7,.45,'Team: [add member names and contributions before upload]',19,TEAL,True)
+    text(slide,.7,1.85,11.7,.45,'Author: Kota Sravan (solo participant)',19,TEAL,True)
     for i,(h,d) in enumerate([('1 · Measure','Hourly traffic, freight routes, road geometry and pedestrian demand'),
        ('2 · Validate','Calibrate behaviour and SSM against independent field conflict observations'),
        ('3 · Engineer','Cost, right-of-way, accessibility and before/after safety review')]):

@@ -220,5 +220,4 @@ See [data/sources.md](data/sources.md), [data_manifest.json](data_manifest.json)
 
 ## Team
 
-- **[Add team member name]** — [Contribution]
-- **[Add team member name]** — [Contribution]
+- **Kota Sravan** — Solo participant (research, SUMO simulation, machine learning, backend API, frontend dashboards, documentation, and presentation).
